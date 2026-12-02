@@ -1,7 +1,7 @@
 # WhatsApp Cache Cleaner
 
 **Author:** ELANGOVAN  
-**NVDA add-on version:** 1.10
+**NVDA add-on version:** 1.11.0 (release 1.11)
 
 WhatsApp Cache Cleaner is an NVDA add-on for Windows. It provides a keyboard-accessible workflow to inspect recognised WhatsApp cache folders, check for related running processes, and clean recognised cache folders after confirmation.
 
@@ -33,7 +33,7 @@ Requirements: Python 3.
 python build_addon.py
 ```
 
-The script creates `dist/WhatsApp-Cache-Cleaner-1.10.nvda-addon`.
+The script creates `dist/WhatsApp-Cache-Cleaner-1.11.0.nvda-addon`.
 
 ## Project contents
 
@@ -44,4 +44,4 @@ The script creates `dist/WhatsApp-Cache-Cleaner-1.10.nvda-addon`.
 
 ## Compatibility
 
-The manifest currently declares NVDA 2022.1 as the minimum version and NVDA 2025.3.1 as the last tested version. Compatibility with other NVDA versions should be verified before publishing a new release.
+The manifest declares NVDA 2022.1 as the minimum version and NVDA 2026.3.2 as the last tested version. The maintainer reports that the add-on was tested successfully with NVDA 2026.3.2. The minimum supported version remains unchanged.
