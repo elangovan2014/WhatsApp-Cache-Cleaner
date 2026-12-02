@@ -1,5 +1,5 @@
 # -*- coding: UTF-8 -*-
-# WhatsApp Cache Cleaner 1.10
+# WhatsApp Cache Cleaner 1.11
 # Separate scan, process check, and confirmed cleanup.
 import os
 import json
@@ -166,7 +166,7 @@ def inspect_processes(package_path):
 class InspectorFrame(wx.Frame):
     def __init__(self, parent, package):
         super(InspectorFrame, self).__init__(
-            parent, title="WhatsApp Cache Cleaner 1.10",
+            parent, title="WhatsApp Cache Cleaner 1.11",
             size=(850, 590), style=wx.DEFAULT_FRAME_STYLE
         )
         self.package = package
@@ -407,7 +407,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
         super(GlobalPlugin, self).__init__()
         self.frame = None
         self.menu = gui.mainFrame.sysTrayIcon.toolsMenu
-        self.menu_item = self.menu.Append(wx.ID_ANY, "WhatsApp Cache Cleaner 1.10...")
+        self.menu_item = self.menu.Append(wx.ID_ANY, "WhatsApp Cache Cleaner 1.11...")
         gui.mainFrame.sysTrayIcon.Bind(wx.EVT_MENU, self.on_menu, self.menu_item)
 
     def terminate(self):
@@ -428,7 +428,7 @@ class GlobalPlugin(globalPluginHandler.GlobalPlugin):
     def on_menu(self, event):
         self.open_inspector()
 
-    @script(description="Open WhatsApp Cache Cleaner 1.10")
+    @script(description="Open WhatsApp Cache Cleaner 1.11")
     def script_openInspector(self, gesture):
         self.open_inspector()
 
